@@ -11,7 +11,7 @@ app.get('/', async (req, res) => {
       { $inc: { count: 1 } },
       { upsert: true, returnDocument: 'after' }
     );
-    res.send(`<h1>Node.js App - Evana Joseph 2547225</h1><p>MongoDB connected</p><p>Visits: ${counter.count}</p>`);
+    res.send(`<h1>Node.js App - Evana Joseph 2547225</h1><p>MongoDB connected successfully</p><p>Visits: ${counter.count}</p>`);
   } catch (err) {
     res.status(500).send('Database not connected');
   }
